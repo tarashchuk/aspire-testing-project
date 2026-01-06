@@ -14,8 +14,8 @@
 
 	"hostRequirements": {
 		"cpus": 8,
-		"memory": "32gb",
-		"storage": "64gb"
+		"memory": "8gb",
+		"storage": "16gb"
 	},
 
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
